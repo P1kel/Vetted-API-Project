@@ -1,5 +1,44 @@
 body {
     text-align: center;
+    background-color: #080d19;
+    color: white;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 1px solid #29364d;
+}
+
+header h2 {
+    font-size: 18px;
+    margin: 0;
+}
+
+header p {
+    font-size: 14px;
+    margin: 0;
+    color: #94a3b8;
+}
+
+.subtitle{
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #91b8ff;
+}
+
+.description {
+    font-size: 16px;
+    color: #a3b1cb;
+}
+
+#dateInput,
+#generateButton {body {
+    text-align: center;
     background-color: black;
     color: white;
 }
@@ -41,4 +80,86 @@ h1 {
     font-size: 18px;
     line-height: 1.5;
     max-width: 800px;
+}
+    padding:10px;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+#dateInput {
+    border: 1px solid #34425e;
+    color: #eef4ff;
+    background-color: #121c30;
+    border-radius: 8px;
+    color-scheme: dark;
+}
+
+#generateButton {
+    background-color: #315fc5;
+    border-radius: 8px;
+    padding: 12px 24px;
+    color: white;
+    border: none;
+    cursor:pointer;
+    transition: background-color 0.3s ease;
+    
+}
+#generateButton:hover {
+    background-color: #4275e0;
+}
+
+h1 {
+    font-size: 42px;
+    margin-top: 15px;
+    color: #eef4ff;
+}
+
+.picture-card {
+    background-color: #10192a;
+    max-width: 800px;
+    width: 90%;
+    margin: 30px auto;
+    border: 1px solid #29364d;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.picture-info {
+    padding: 24px;
+    text-align: left;
+}
+
+#spaceImage {
+width: 100%;
+display:block;
+}
+
+#pictureTitle {
+    font-size: 28px;
+    margin-top: 10px;
+}
+
+#pictureDate {
+    font-size: 14px;
+    color: #94a3b8;
+}
+
+#pictureExplanation {
+    text-align: left;
+    margin-top: 20px;
+    margin-left: auto;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 800px;
+    color: #a3b1cb;
+}
+
+.hero {
+    padding: 50px 20px;
+    background-color:#10192a;
+}
+
+footer{
+    color: #a3b1cb;
+    padding: 5px;
 }

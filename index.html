@@ -3,20 +3,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Astrovault</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>NASA Picture of the Day Generator</h1>
+    <header>
+        <h2>Astrovault</h2>
+        <p>NASA APOD</p>
+    </header>
+
+    <div class="hero">
+        <p class="subtitle"> EXPLORE THE UNIVERSE</p>
+    <h1>Discover something amazing</h1>
+        <p class="description">Explore decades of astronomical imagery and discovery, one day at a time.</p>
+
     <input type = "date" id = "dateInput">
-    <button id = "generateButton">Generate</button>
-       
+    <button id = "generateButton">🚀🌌 Explore</button>
+     
+       </div>
+       <div class="picture-card" id = "pictureCard" hidden>
+
+    <img id="spaceImage" src="">
+    <div class="picture-info">
+        <p class="subtitle">ASTRONOMY PICTURE OF THE DAY</p>
     <h2 id="pictureTitle"></h2>
     <h3 id="pictureDate"></h3>
-    <img id="spaceImage" src="">
-
     <p id="pictureExplanation"></p>
+
+    </div>
+       </div>
+
+       <footer>
+           <p>&copy; Powered by NASA Open Data</p>
+       </footer>
 
 <script src = "script.js"></script>
 </body>
-</html>
+</html> 
